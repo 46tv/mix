@@ -9,7 +9,7 @@ https://tv-trt2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id="BEYAZTV.tr"             tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/BEYAZTV.png"                       ,BEYAZ TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id="TV4.tr"                 tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/TV4.png"                           ,TV 4
-https://turkmedya-live.ercdn.net/tv4/tv4_720p.m3u8
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id="Fox.tr"                 tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/NOW.png"                           ,NOW
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id""                        tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/tivi6.png"                         ,TiVi 6
@@ -37,7 +37,7 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id="TV2.tr"                 tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/TEVE2.png"                         ,TEVE2
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_1080p.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id="360.tr"                 tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/360TV.png"                         ,360
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id"tytturk.tr"              tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/tyt-turk.png"                      ,TYT TURK
 https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id=""                       tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/TRT_4K.png"                        ,TRT 4K
@@ -204,7 +204,7 @@ https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id"tgrthaber.tr"            tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/TGRTHABER.png"                     ,TGRT HABER
 https://canli.tgrthaber.com/tgrt.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id"24.tr"                   tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/TV24.png"                          ,24 HD
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
+https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id"gzttv.tr"                tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/gzt.png"                           ,GZT
 https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id"tvnet.tr"                tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/tvnet.png"                         ,TV NET
