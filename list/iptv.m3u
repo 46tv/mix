@@ -69,7 +69,7 @@ https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id="kanalavrupa.tr"         tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/KanalAvrupa.png"                   ,KANAL AVRUPA	
 https://api-tv27.yayin.com.tr/kanalavrupa/index.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id="ATV.tr"                 tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/ATVAVRUPA.png"                     ,ATV AVRUPA
-http://162.212.179.33/dvrfl05/gin-atvavrupa/playlist.m3u8
+https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id="EuroD.tr"               tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/euro-d.png"                        ,EURO D
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id="EuroSTAR.tr"            tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/euro-star.png"                     ,EUROSTAR
@@ -219,6 +219,9 @@ https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
 https://halktv-live.daioncdn.net/halktv/halktv_1080p.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id""                        tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/"                                  ,NEO HABER TV
 https://edge.taksimbilisim.com/neohaber/bant1/playlist.m3u8
+
+#EXTINF:-1  group-title="🇹🇷 | ULUSAL CH"   tvg-id=""                       tvg-logo=""                                                                                       ,KOZA TV
+https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/koza3.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id="turkhaber.tr"           tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/THHABER.png"                       ,TH HABER	
 https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 group-title="🇹🇷 | ULUSAL CH"    tvg-id="tbmm.tr"                tvg-logo="https://raw.githubusercontent.com/46tv/mix/main/logo/TBMMTV.png"                        ,TBMM TV	
@@ -7400,3 +7403,95 @@ https://vuvuu.enesgonullu2009-356.workers.dev/?url=https://kool.to/kool-iptv/pla
 https://vuvuu.enesgonullu2009-356.workers.dev/?url=https://kool.to/kool-iptv/play/20011528213ebb4acbb6ab
 #EXTINF:-1 group-title="Kool Turkey ",ZONGULDAK KANAL Z
 https://vuvuu.enesgonullu2009-356.workers.dev/?url=https://kool.to/kool-iptv/play/5674599843ebb4acbb6ab
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              tvg-logo="https://www.filbox.com.tr/filbox.png"
+
+
+
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",TRT 1
+http://exchange.cdnrdn.com:9090/TR/trt1hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",TRT 2
+http://exchange.cdnrdn.com:9090/TR/trt2hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",TRT BELGESEL
+http://exchange.cdnrdn.com:9090/TR/trtbelgeselhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",TRT SPOR
+http://exchange.cdnrdn.com:9090/TR/trtsporhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",RER COCUK
+http://exchange.cdnrdn.com:9090/TR/trtcocukhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",TRT HABER
+http://exchange.cdnrdn.com:9090/TR/trthaberhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",TRT TURK
+http://exchange.cdnrdn.com:9090/TR/trtturkhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",TRT AVAZ
+http://exchange.cdnrdn.com:9090/TR/trtavazhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",NOW TV
+http://exchange.cdnrdn.com:9090/TR/nowhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",ATV
+http://exchange.cdnrdn.com:9090/TR/atvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",STAR TV
+http://exchange.cdnrdn.com:9090/TR/startvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",KANAL D
+http://exchange.cdnrdn.com:9090/TR/kanaldhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",SHOW TV
+http://exchange.cdnrdn.com:9090/TR/showtvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",TV 2
+http://exchange.cdnrdn.com:9090/TR/tv2hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",TV 4
+http://exchange.cdnrdn.com:9090/TR/tv4hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",TV 8
+http://exchange.cdnrdn.com:9090/TR/tv8hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",TV 8 INT
+http://exchange.cdnrdn.com:9090/TR/tv8int-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",360 TV
+http://exchange.cdnrdn.com:9090/TR/360tvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",EKOLTV
+http://exchange.cdnrdn.com:9090/TR/ekoltvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",TLC
+http://exchange.cdnrdn.com:9090/TR/tlc-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",DMAX
+http://exchange.cdnrdn.com:9090/TR/dmax-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",KANAL 1
+http://exchange.cdnrdn.com:9090/TR/kanal1hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",CNNTURK
+http://exchange.cdnrdn.com:9090/TR/cnnturkhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",TV5
+http://exchange.cdnrdn.com:9090/TR/tv5-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",APARA
+http://exchange.cdnrdn.com:9090/TR/aparahd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",ASPOR
+http://exchange.cdnrdn.com:9090/TR/asporhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",SIFIR TV
+http://exchange.cdnrdn.com:9090/TR/sifirtvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",SHOWMAX
+http://exchange.cdnrdn.com:9090/TR/showmaxhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",KOZA TV
+http://exchange.cdnrdn.com:9090/TR/kozatv-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",KANAL 7
+http://exchange.cdnrdn.com:9090/TR/kanal7hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",EURO D
+http://exchange.cdnrdn.com:9090/TR/eurod-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",SHOWTURK
+http://exchange.cdnrdn.com:9090/TR/showturkhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+
+#EXTINF:-1 group-title="Filbox"                      tvg-logo="https://www.filbox.com.tr/filbox.png",BEYAZ TV
+http://exchange.cdnrdn.com:9090/TR/beyazhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+
+
+
+
+
+
